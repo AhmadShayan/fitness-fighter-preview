@@ -4,22 +4,22 @@ import { motion } from "framer-motion";
 const zones = [
   {
     "name": "Free Weights",
-    "desc": "Full dumbbell rack, barbells, and power racks for heavy compound lifts.",
+    "desc": "Full dumbbell rack, barbells, and benches for compound lifts.",
     "img": "/photos/zone-1.jpg"
   },
   {
     "name": "Machine Floor",
-    "desc": "Complete resistance machine lineup for targeted muscle work.",
+    "desc": "Resistance machines for targeted, isolated muscle work.",
     "img": "/photos/zone-2.jpg"
   },
   {
     "name": "Cardio Area",
-    "desc": "Treadmills, stationary bikes, and ellipticals for conditioning.",
+    "desc": "Treadmills and bikes for warm-up and conditioning.",
     "img": "/photos/zone-3.jpg"
   },
   {
     "name": "Functional Zone",
-    "desc": "Open-floor space for circuits, stretching, and mobility work.",
+    "desc": "Open space for circuits, stretching, and movement training.",
     "img": "/photos/zone-4.jpg"
   }
 ];
@@ -32,17 +32,17 @@ const programs = [
   {
     "num": "02",
     "name": "Weight Loss",
-    "desc": "Structured cardio + nutrition guidance for real fat loss."
+    "desc": "Structured cardio + nutrition guidance for fat loss."
   },
   {
     "num": "03",
     "name": "Personal Training",
-    "desc": "One-on-one sessions with a dedicated certified coach."
+    "desc": "One-on-one coaching tailored to your specific goals."
   },
   {
     "num": "04",
     "name": "Body Transformation",
-    "desc": "Complete recomposition programs — lose fat, build muscle."
+    "desc": "Recomposition programs — drop fat and build muscle together."
   }
 ];
 
@@ -60,7 +60,7 @@ export default function Services() {
               </h2>
             </div>
             <p className="max-w-md text-chalk/70 text-lg leading-relaxed">
-              Full-floor setup with dedicated zones — so you're never waiting for equipment, even at peak hours.
+              A complete gym floor with everything you need to train effectively — and nothing you do not.
             </p>
           </motion.div>
           <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-5">

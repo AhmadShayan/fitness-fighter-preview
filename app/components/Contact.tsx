@@ -15,7 +15,7 @@ export default function Contact() {
             Walk in.<br /><span className="accent-gradient-text">Work out.</span>
           </h2>
           <p className="mt-6 text-chalk/70 text-lg leading-relaxed">
-            Your first session is free. Come see the gym, meet the team, and decide if Fitness Aura is right for you.
+            Your first session is free. Come see the gym, meet the team, and decide if Fitness Fighter is right for you.
           </p>
         </motion.div>
         <div className="mt-14 grid lg:grid-cols-2 gap-6">
@@ -30,7 +30,7 @@ export default function Contact() {
               <a href={`tel:${business.phoneIntl}`} className="group inline-flex items-center justify-center gap-2 bg-accent-500 hover:bg-accent-400 text-dark px-6 py-4 font-bold uppercase tracking-[0.15em] text-xs transition">
                 <Phone size={16} /> Call now <ChevronRight size={16} className="group-hover:translate-x-1 transition" />
               </a>
-              <a href={`https://wa.me/${business.phoneIntl}?text=${encodeURIComponent("Assalamualaikum! I want to book a free trial at " + business.name + ".")}`} target="_blank" rel="noopener" className="inline-flex items-center justify-center gap-2 border-2 border-accent-500/60 hover:border-accent-500 text-chalk hover:bg-accent-500/5 px-6 py-4 font-bold uppercase tracking-[0.15em] text-xs transition">
+              <a href={`https://wa.me/${business.phoneIntl}?text=${encodeURIComponent("Assalamualaikum! I want to book at " + business.name + ".")}`} target="_blank" rel="noopener" className="inline-flex items-center justify-center gap-2 border-2 border-accent-500/60 hover:border-accent-500 text-chalk hover:bg-accent-500/5 px-6 py-4 font-bold uppercase tracking-[0.15em] text-xs transition">
                 <MessageCircle size={16} /> WhatsApp
               </a>
             </div>

@@ -6,12 +6,12 @@ const display = Bebas_Neue({ subsets: ["latin"], weight: ["400"], variable: "--f
 const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fitness-aura-preview.vercel.app"),
-  title: "Fitness Aura · Johar Town",
-  description: "Fitness Aura Gym in Johar Town, Lahore — rated 4.8★ by 34 members.",
+  metadataBase: new URL("https://fitness-fighter-preview.vercel.app"),
+  title: "Fitness Fighter Club · Gulfishan Colony",
+  description: "Fitness Fighter Club in Gulfishan Colony, Lahore — 4.8-star rated community gym.",
   openGraph: {
-    title: "Fitness Aura · Johar Town",
-    description: "Johar Town, Lahore's top-rated fitness destination. 34 members strong.",
+    title: "Fitness Fighter Club · Gulfishan Colony",
+    description: "Gulfishan Colony, Lahore — 4.8★ rated fitness club. 14 members strong.",
     type: "website",
   },
 };

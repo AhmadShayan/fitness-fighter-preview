@@ -6,22 +6,22 @@ const icons = [Users, Trophy, Clock, Shield];
 const values = [
   {
     "title": "4.8★ Rated",
-    "desc": "Top-rated gym in Johar Town — real reviews, real results.",
+    "desc": "Top-rated gym in Gulfishan Colony — verified by 14 members.",
     "iconIdx": 0
   },
   {
-    "title": "34 Members",
-    "desc": "A growing community of serious fitness enthusiasts.",
+    "title": "14 Members",
+    "desc": "A tight-knit, serious fitness community.",
     "iconIdx": 1
   },
   {
-    "title": "Prime Location",
-    "desc": "Conveniently in Aaman Business Centre, Johar Town.",
+    "title": "Local Gym",
+    "desc": "Conveniently inside Gulfishan Colony — walk-in ready.",
     "iconIdx": 2
   },
   {
-    "title": "Expert Coaching",
-    "desc": "Certified trainers committed to your progress.",
+    "title": "Real Coaching",
+    "desc": "Trainers who push you further than you push yourself.",
     "iconIdx": 3
   }
 ];
@@ -39,19 +39,19 @@ export default function About() {
           </div>
           <div className="absolute -bottom-6 -left-6 bg-accent-500 text-dark px-8 py-5 skew-x-[-3deg] shadow-2xl shadow-accent-500/40">
             <div className="skew-x-[3deg]">
-              <div className="text-[10px] uppercase tracking-[0.2em] font-bold">Top Rated in Johar Town</div>
-              <div className="display text-5xl mt-1">34+</div>
+              <div className="text-[10px] uppercase tracking-[0.2em] font-bold">Top Rated in Gulfishan Colony</div>
+              <div className="display text-5xl mt-1">14+</div>
               <div className="text-xs font-bold uppercase">Members</div>
             </div>
           </div>
         </motion.div>
 
         <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.9 }}>
-          <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— About Fitness Aura</div>
+          <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— About Fitness Fighter</div>
           <h2 className="mt-4 display text-5xl lg:text-7xl text-chalk leading-[0.9]">
-            Your<br />strongest<br /><span className="accent-gradient-text">self.</span>
+            Train hard.<br />Stay<br /><span className="accent-gradient-text">strong.</span>
           </h2>
-          <p className="mt-6 text-chalk/75 text-lg leading-relaxed">Fitness Aura Gym is Johar Town's rising fitness destination. Tucked in the Aaman Business Centre, our members come for the community and stay for the results. With a 4.8-star rating built entirely on real member feedback, we've earned our reputation one rep at a time.</p>
+          <p className="mt-6 text-chalk/75 text-lg leading-relaxed">Fitness Fighter Club is Gulfishan Colony's go-to gym for serious training. With a 4.8-star rating earned by 14 real members, we have built a community where results come first — no fluff, no shortcuts, just hard work and real coaching.</p>
           <div className="mt-10 grid sm:grid-cols-2 gap-4">
             {values.map((v, i) => {
               const Icon = icons[v.iconIdx];
