@@ -1,0 +1,15 @@
+export const business = {
+  name: "Fitness Aura Gym",
+  shortName: "Fitness Aura",
+  tagline: "Elevate your aura.",
+  city: "Johar Town",
+  cityLong: "Johar Town, Lahore",
+  address: "Aaman Business Centre, Service Rd, Block H-3, Johar Town, Lahore",
+  phone: "0326 4939291",
+  phoneIntl: "923264939291",
+  rating: 4.8,
+  reviewCount: 34,
+  placeId: "ChIJ59vJmU4DGTkR-n_dhV9Aurw",
+  hoursSummary: "Open daily",
+  googleMapsQuery: "Fitness Aura Gym Johar Town Lahore",
+};
